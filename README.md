@@ -40,7 +40,7 @@ Photera is written from scratch using Unity Compute and Image Effect shaders.
 
 <p align="center">
   <img src="Images/Image%20Sequence_014_0180.png" alt="Photera Render" width="100%" /><br />
-  <img src="Images/Screenshot%202026-12-05%20033050.png" alt="Photera Render" width="100%" /><br />
+  <img src="Images/San Miguel Arches.png" alt="Photera Render" width="100%" /><br />
   <img src="Images/Screenshot%202026-09-03%20214102.png" alt="Photera Render" width="100%" /><br />
   <img src="Images/Screenshot%202026-11-26%20004342.png" alt="Photera Render" width="100%" /><br />
   <img src="Images/Screenshot%202026-12-07%20183446.png" alt="Photera Render" width="100%" /><br />
